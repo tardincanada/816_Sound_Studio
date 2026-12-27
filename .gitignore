@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+build/
+dist/
+*.spec
+.pytest_cache/
+# músicas do usuário
+/Entrada/
+/Saída/
